@@ -14,7 +14,7 @@ mTwitch.core.mrc requires the JSON parser from above to be loaded
 4. Click `File` then `Load`
 5. Navigate to the folder in which you moved the script(s) to.
 6. Select the script(s) and then click `Open`
-7. Click OK
+7. Click `OK`
 8. If a box pops up asking if you wish to run initialization commands, click `OK`
 
 
