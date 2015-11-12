@@ -1,4 +1,6 @@
 ## [Home](https://github.com/SReject/mTwitch/wiki)  
+[About]()  
+[Goals]()  
 
 ## Scripts
 [mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)  
