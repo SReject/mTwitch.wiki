@@ -1,7 +1,6 @@
 **[About](https://github.com/SReject/mTwitch/wiki#about)**  
-**[Goals](https://github.com/SReject/mTwitch/wiki#goals)**  
-**[Requirements]()**  
-**[Installing]()**  
+**[Requirements](https://github.com/SReject/mTwitch/wiki/requirements)**  
+**[Installing](https://github.com/SReject/mTwitch/wiki/installing)**  
 **[Scripts](https://github.com/SReject/mTwitch/wiki#scripts)**  
 &nbsp;&nbsp;[mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)  
 &nbsp;&nbsp;[mTwitch.StateToTopic.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.StateToTopic.mrc)  
