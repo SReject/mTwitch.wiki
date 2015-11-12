@@ -1,5 +1,4 @@
 **[About](https://github.com/SReject/mTwitch/wiki#about)**  
-**[Requirements](https://github.com/SReject/mTwitch/wiki/requirements)**  
 **[Installing](https://github.com/SReject/mTwitch/wiki/installing)**  
 **[Scripts](https://github.com/SReject/mTwitch/wiki#scripts)**  
 &nbsp;&nbsp;[mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)  
