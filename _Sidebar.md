@@ -1,7 +1,5 @@
 [Home](https://github.com/SReject/mTwitch/wiki)
 -
-Scripts
--
 [mTwitch.Core.mrc]()
 [mTwitch.StateToTopic.mrc]()
 [mTwitch.OnlinePopup.mrc]()
