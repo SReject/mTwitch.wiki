@@ -1,9 +1,9 @@
-[Home](https://github.com/SReject/mTwitch/wiki)
+[Home](https://github.com/SReject/mTwitch/wiki)  
 
----
+___ 
 
-[mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)
-[mTwitch.StateToTopic.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.StateToTopic.mrc)
-[mTwitch.OnlinePopup.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OnlinePopup.mrc)
-[mTwitch.GroupChat.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.GroupChat.mrc)
-[mTwitch.OAuth.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OAuth.mrc)
+[mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)  
+[mTwitch.StateToTopic.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.StateToTopic.mrc)  
+[mTwitch.OnlinePopup.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OnlinePopup.mrc)  
+[mTwitch.GroupChat.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.GroupChat.mrc)  
+[mTwitch.OAuth.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OAuth.mrc)  
