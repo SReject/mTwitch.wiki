@@ -5,12 +5,8 @@ mTwitch started out as a single mIRC script of my own as an attempt to normalize
 The goal of the project is normalize twitch and add a rich feature set with minor configurations required if any. Along with that, the code is modularized so users may pick-and-choose which features they would like without the requirement of the entire code base.
 
 # Scripts
-
 ### [mTwitch.Core.mrc]()
 This script is required by all others in the repo. It holds the codebase and modular system used across all other mTwitch scripts.
-
-### [mTwitch.iSupport.mrc]()
-Supplies mIRC with a RPL_ISUPPORT(005 numeric) message. This is depreciated and will be merged with `mTwitch.Core.mrc`.
 
 ### [mTwitch.StateToTopic.mrc]()
 This script makes use of the IRC channel topic to give details about the state of the stream(online, offline, game played, stream title, hosting) and gives various details about the state of chat(Sub-Only, Slow mode, R9kBeta Mode)
