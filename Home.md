@@ -1,7 +1,6 @@
 # About
-mTwitch started out as a single mIRC script of my own as an attempt to normalize [twitch.tv](twitch.tv)'s IRC chat interface so it more closely conformed to the IRC standard. From there it has grown into not only attempting to normalize, but to add small features to make the experience of using twitch's chat from within mIRC more pleasant.
+mTwitch started out as a single mIRC script of my own as an attempt to normalize [twitch.tv](twitch.tv)'s IRC chat interface so it more closely conformed to the IRC standard. From there it has grown into not only attempting to normalize, but to add small features to make the experience of using twitch's chat from within mIRC more pleasant.  
 
-# Goals
 The goal of the project is normalize twitch and add a rich feature set with minor configurations required if any. Along with that, the code is modularized so users may pick-and-choose which features they would like without the requirement of the entire code base.
 
 # Scripts
