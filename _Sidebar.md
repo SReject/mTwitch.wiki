@@ -1,8 +1,8 @@
 ## [Home](https://github.com/SReject/mTwitch/wiki)  
-[About]()  
-[Goals]()  
+[About](https://github.com/SReject/mTwitch/wiki#about)  
+[Goals](https://github.com/SReject/mTwitch/wiki#goals)  
 
-## Scripts
+## [Scripts](https://github.com/SReject/mTwitch/wiki#scripts)
 [mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)  
 [mTwitch.StateToTopic.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.StateToTopic.mrc)  
 [mTwitch.OnlinePopup.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OnlinePopup.mrc)  
