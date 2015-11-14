@@ -16,6 +16,9 @@ This script builds on top of `mTwitch.StateToTopic.mrc` to supply a popup notifi
 **[mTwitch.GroupChat.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.GroupChat.mrc)**  
 Seamlessly enables whispers for mIRC. When installed, whispers function as IRC queries both to send(/msg user) and when received.  
 
+**[mTwitch.DisplayName.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.DisplayName.mrc)**  
+Makes use of a user's display name for purposes of displaying messages; both sent and recieved.  
+
 **[mTwitch.OAuth.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OAuth.mrc)**  
 Generates a full-access OAuth token from within mIRC for your twitch account. Most likely not needed unless you want to give mIRC permissions beyond what can be done across IRC.  
 
