@@ -1,12 +1,14 @@
 # Overview
 
-Contains common elements required by all scripts.
+Contains common functionality that may be required by all other mTwitch scripts.
 
 # Functionality
-Determines if connection or address is a twitch server.  
-Requests all ircv3 message tags supported by Twitch.  
-Tracks the state(hosting, sub only, slow, r9k beta) of chat.  
-Injects an `RPL_SUPPORT`(005 token) to twitch-server connections defining the network as `twitch.tv` or `group.twitch.tv`  
+* Determines if connection or address is a twitch server.  
+* Requests all IRCv3 message tags supported by Twitch.  
+* Tracks the state (hosting, sub only, slow, r9k beta) of chat. 
+* Converts channel names to lowercase as twitch's stream names are case-sensitive. 
+* Injects an `RPL_SUPPORT` to twitch-server connections defining the network as `twitch.tv` or `group.twitch.tv` respectively.
+
 
 
 
