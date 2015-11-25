@@ -6,5 +6,3 @@ Requires [mTwitch.StateToTopic.mrc](https://github.com/SReject/mTwitch/wiki/mTwi
 
 # Functionality
 To select a stream to monitor right click in the buffer area of the stream's chat window and click 'Enable Online Popup`. To stop monitoring a stream, right click the stream's chat window and click `Disable Online Popup`
-
-# [Download](https://raw.githubusercontent.com/SReject/mTwitch/master/mTwitch.OnlinePopup.mrc)
