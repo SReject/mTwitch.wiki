@@ -7,5 +7,5 @@
 &nbsp;&nbsp;[mTwitch.GroupChat.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.GroupChat.mrc)  
 &nbsp;&nbsp;[mTwitch.DisplayName.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.DisplayName.mrc)  
 &nbsp;&nbsp;[mTwitch.OAuth.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OAuth.mrc)  
-
+**[Contact](https://github.com/SReject/mTwitch/wiki/contact)**
  
