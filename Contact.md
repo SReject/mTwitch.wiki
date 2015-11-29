@@ -1,0 +1,3 @@
+If you have questions, comments, suggestions, flames or simply want to participate in discussions related to mIRC and twitch, you can join **mirchelp**'s twitch chat channel.
+
+If you need to contact the Author, you may do so by messaging SReject on [SwiftIRC](irc://irc.swiftirc.net:6667/msl)
