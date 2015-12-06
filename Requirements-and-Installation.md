@@ -4,8 +4,9 @@ mIRC v7.43 or later
 [JSON For mIRC](http://hawkee.com/snippet/10194/) loaded
 
 # Dependencies
+mTwitch.core.mrc requires the [JSON for mIRC](http://hawkee.com/snippet/10194/) script to be loaded first.    
 All scripts require mTwitch.Core.mrc to be loaded to function  
-mTwitch.core.mrc requires the JSON parser from above to be loaded  
+
 
 # Installation
 1. Download the script(s) you wish to load
