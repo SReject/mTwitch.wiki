@@ -7,14 +7,13 @@ The goal of the project is normalize twitch and add a rich feature set with as l
 **[mTwitch.Core.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.Core.mrc)**  
 This script is required by all others in the repo. It holds the codebase and modular system used across all other mTwitch scripts.  
 
+It also includes seamless whisper integration. That is whispers function as IRC queries both to send(/msg user) and when received.  
+
 **[mTwitch.StateToTopic.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.StateToTopic.mrc)**  
 This script makes use of the IRC channel topic to give details about the state of the stream(online, offline, game played, stream title, hosting) and gives various details about the state of chat(Sub-Only, Slow mode, R9kBeta Mode)  
 
 **[mTwitch.OnlinePopup.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.OnlinePopup.mrc)**  
 This script builds on top of `mTwitch.StateToTopic.mrc` to supply a popup notification when a selected streams first go online.
-
-**[mTwitch.GroupChat.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.GroupChat.mrc)**  
-Seamlessly enables whispers for mIRC. When installed, whispers function as IRC queries both to send(/msg user) and when received.  
 
 **[mTwitch.DisplayName.mrc](https://github.com/SReject/mTwitch/wiki/mTwitch.DisplayName.mrc)**  
 Makes use of a user's display name for purposes of displaying messages; both sent and recieved.  
